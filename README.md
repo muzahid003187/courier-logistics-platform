@@ -145,8 +145,9 @@ courier-logistics-platform/
 ---
 
 ## Submission Links Checklist
-- **GitHub Repository:** `<add repo link>`
-- **Live Frontend URL:** `<add Vercel/Netlify URL>`
-- **Live Backend URL:** `<add Render URL>`
+- **GitHub Repository:** https://github.com/muzahid003187/courier-logistics-platform
+- **Live Frontend URL (Vercel):** https://courier-logistics-platform-seven.vercel.app/
+- **Live Backend URL (Render):** https://courier-logistics-platform-mj8w.onrender.com
+- **API Docs (Swagger UI):** https://courier-logistics-platform-mj8w.onrender.com/docs
 - **Admin Account:** `admin@swiftroute.dev` / `Admin@123`
 - **Customer Account:** `user@swiftroute.dev` / `User@123`
